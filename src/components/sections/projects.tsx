@@ -38,7 +38,7 @@ const projects: Project[] = [
     tags: ["Flutter", "PHP", "MySQL", "Firebase"],
     description:
       "A full-stack hostel platform serving 1,000+ students at 99% uptime - role-based access for students, wardens and admins, QR entry/exit tracking, and automated gate-pass and grievance workflows that cut processing time by 60%.",
-    liveLink: "https://play.google.com/store",
+    liveLink: "https://play.google.com/store/apps/details?id=in.ac.gmu.hostel",
     liveLabel: "Play Store",
     githubLink: profile,
   },
